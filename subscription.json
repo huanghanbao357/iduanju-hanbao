@@ -2880,6 +2880,15 @@
       "name": "ZRF聚合",
       "version": "1.0.15",
       "manifest": "https://raw.githubusercontent.com/gumenglanhu/idj-plugins/main/plugins/zrfme/manifest.json"
+    },
+    {
+      "id": "com.iduanju.novel.jiuxiao",
+      "name": "九霄中文网",
+      "version": "1.0.0",
+      "type": "novel",
+      "adult": false,
+      "description": "九霄中文网小说源：榜单/分类/搜索/详情/目录/正文，正文广告清洗",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/jiuxiao.idjplugin"
     }
   ]
 }
