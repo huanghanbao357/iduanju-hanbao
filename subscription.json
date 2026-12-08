@@ -30,6 +30,15 @@
     },
     {
       "adult": true,
+      "description": "2048 AI短剧：最近更新、AI短剧选集、最热与全部分区，关键词搜索；封面走站点图片代理小图，播放走接口 HLS 代理。",
+      "id": "com.idj.ai2048",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/ai2048.idjplugin",
+      "name": "2048 AI短剧",
+      "type": "video",
+      "version": "1.0.0"
+    },
+    {
+      "adult": true,
       "description": "爱丽丝书屋：小说书源。",
       "id": "com.alicesw.novel",
       "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/bookSource_alicesw.json",
