@@ -1,8 +1,51 @@
-{
-  "bookSourceUrl": "plugin:com.alicesw.novel",
-  "_idjPlugin": "com.alicesw.novel",
-  "bookSourceName": "爱丽丝书屋",
-  "bookSourceGroup": "插件",
-  "bookSourceType": 0,
-  "enabled": true
-}
+[
+  {
+    "bookSourceName": "爱丽丝书屋（新版API）",
+    "bookSourceUrl": "https://www.alicesw.com",
+    "bookSourceType": 0,
+    "bookSourceGroup": "小说",
+    "enabled": true,
+    "enabledExplore": true,
+    "enabledCookieJar": true,
+    "bookSourceComment": "2026-12-09 站点改版后按新 JSON 接口重做：分类/搜索/详情/目录/正文均走 /api/v1，免登录。年龄确认接口实测不存在（404），接口本身不拦。",
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36\"}",
+    "exploreUrl": "[{\"title\": \"科幻\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=25&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"校园\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=17&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"玄幻\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=18&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"乡村\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=19&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"都市\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=20&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"乱伦\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=21&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"武侠\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=22&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"系统\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=23&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"穿越\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=24&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"同人\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=27&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"言情\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=16&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}, {\"title\": \"经典\", \"url\": \"https://www.alicesw.com/api/v1/books?category_id=29&page={{page}}&size=20\", \"style\": {\"layout_flexBasisPercent\": 0.25, \"layout_flexGrow\": 1}}]",
+    "searchUrl": "https://www.alicesw.com/api/v1/search?q={{key}}&page={{page}}",
+    "ruleExplore": {
+      "bookList": "$.data.books",
+      "name": "$.title",
+      "author": "$.original_author",
+      "coverUrl": "$.cover_url",
+      "intro": "$.synopsis",
+      "kind": "$.category.name",
+      "lastChapter": "$.chapter_count",
+      "bookUrl": "https://www.alicesw.com/api/v1/books/{{$.id}}"
+    },
+    "ruleSearch": {
+      "bookList": "$.data.items",
+      "name": "$.title",
+      "author": "$.author_name",
+      "coverUrl": "$.cover_url",
+      "intro": "$.synopsis",
+      "kind": "$.category.name",
+      "bookUrl": "https://www.alicesw.com/api/v1/books/{{$.id}}"
+    },
+    "ruleBookInfo": {
+      "name": "$.data.title",
+      "author": "$.data.original_author",
+      "coverUrl": "$.data.cover_url",
+      "intro": "$.data.synopsis",
+      "kind": "$.data.category.name",
+      "wordCount": "$.data.word_count",
+      "tocUrl": "https://www.alicesw.com/api/v1/books/{{$.data.id}}/chapters"
+    },
+    "ruleToc": {
+      "chapterList": "$.data",
+      "chapterName": "$.display_title",
+      "chapterUrl": "https://www.alicesw.com/api/v1/chapters/{{$.chapter_no}}"
+    },
+    "ruleContent": {
+      "content": "$.data.content"
+    }
+  }
+]

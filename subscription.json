@@ -39,7 +39,7 @@
     },
     {
       "adult": true,
-      "description": "爱丽丝书屋：小说书源。",
+      "description": "爱丽丝书屋：小说书源（新版API书源文件）。",
       "id": "com.alicesw.novel",
       "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/bookSource_alicesw.json",
       "name": "爱丽丝书屋",
@@ -50,7 +50,7 @@
       "adult": true,
       "description": "you爱爱小说：小说书源。",
       "id": "com.uaa3.novel",
-      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/bookSource_uaa3_plugin.json",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/uaa3.idjplugin",
       "name": "you爱爱小说",
       "type": "novel",
       "version": "1.0.0"
