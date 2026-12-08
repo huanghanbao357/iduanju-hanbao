@@ -27,6 +27,15 @@
       "name": "绿果短剧",
       "type": "video",
       "version": "1.0.0"
+    },
+    {
+      "adult": true,
+      "description": "黄果短剧：分类、搜索、详情选集与播放。",
+      "id": "com.idj.huangguo",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/huangguo.idjplugin",
+      "name": "黄果短剧",
+      "type": "video",
+      "version": "1.0.0"
     }
   ]
 }
