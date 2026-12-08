@@ -1,0 +1,8 @@
+{
+  "bookSourceUrl": "plugin:com.alicesw.novel",
+  "_idjPlugin": "com.alicesw.novel",
+  "bookSourceName": "爱丽丝书屋",
+  "bookSourceGroup": "插件",
+  "bookSourceType": 0,
+  "enabled": true
+}
