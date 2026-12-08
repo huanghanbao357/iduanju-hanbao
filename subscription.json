@@ -1,0 +1,23 @@
+{
+  "name": "我的插件订阅",
+  "plugins": [
+    {
+      "adult": true,
+      "description": "911爆料：首页、今日大瓜、正文图文与多视频卡片、搜索和 HLS 播放。（已补 bet.wbdqfrit.cc、bet.ydvaeqfp.cc 新线路域名授权）",
+      "id": "com.idj.911bl",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/911bl.idjplugin",
+      "name": "911爆料",
+      "type": "video",
+      "version": "1.0.12"
+    },
+    {
+      "adult": true,
+      "description": "国产黑料（优）：135分类、搜索、详情选集与 m3u8 播放，播放地址缓存优化。",
+      "id": "com.idj.guochanheiliao",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/guochanheiliao.idjplugin",
+      "name": "国产黑料",
+      "type": "video",
+      "version": "1.0.6"
+    }
+  ]
+}
