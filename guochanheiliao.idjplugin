@@ -46,7 +46,7 @@
     "update": {
       "url": "https://example.invalid/guochanheiliao.idjplugin"
     },
-    "description": "国产黑料（优）：MacCMS 站点分类、搜索、详情选集与 m3u8 播放。由 Legado RSS 源转换，未真机实测；视频 CDN 域名未知，播放可能被域名授权拦截。",
+    "description": "国产黑料：分类、搜索、详情选集与播放。",
     "integrity": {
       "files": {
         "main.js": "sha256-i4ryZemrCe93+FCs5N/U1F5cWpoiu0XtwW24C1P+nqM="
