@@ -18,6 +18,15 @@
       "name": "国产黑料",
       "type": "video",
       "version": "1.0.6"
+    },
+    {
+      "adult": true,
+      "description": "绿果短剧：分类、搜索、详情选集与播放。",
+      "id": "com.idj.lvguo",
+      "manifest": "https://raw.githubusercontent.com/huanghanbao357/iduanju-hanbao/main/lvguo.idjplugin",
+      "name": "绿果短剧",
+      "type": "video",
+      "version": "1.0.0"
     }
   ]
 }
